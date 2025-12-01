@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Eat with Amok's</title>
+  <link rel="stylesheet" href="styles.css" />
+  
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header glass">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo"><img src="images/logo.png" alt="Eat with Amok's logo" style="height: 70px;"></div>
+        <div>
+          <h1>EAT WITH AMOK'S</h1>
+          <p class="muted small">Handmade • Nourishing • Local</p>
+        </div>
+      </div>
+
+      <!-- top dropdown nav for categories included -->
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#hero">Home</a>
+        <div class="nav-dropdown">
+          <button class="drop-btn" aria-haspopup="true" aria-expanded="false">Menus ▾</button>
+          <div class="drop-panel" role="menu" aria-hidden="true">
+            <a href="#cakes" role="menuitem">Cakes</a>
+            <a href="#food" role="menuitem">Food</a>
+            <a href="#smallchops" role="menuitem">Small Chops</a>
+            <a href="#drinks" role="menuitem">Drinks</a>
+          </div>
+        </div>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a id="whatsappTop" href="#" class="whatsapp" aria-label="Order on WhatsApp">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO / FEATURED CTA -->
+    <section id="hero" class="hero container">
+      <div class="hero-grid">
+        <div class="hero-image glass">
+          <img src="images/bg pic.jpg" alt="Featured dish" />
+        </div>
+
+        <aside class="hero-card glass" aria-labelledby="heroTitle">
+          <h2 id="heroTitle">EAT WITH AMOK'S</h2>
+          <p class="muted">Am a caterer, A taste will convince you, i make tasty pasteries and cake, including local and intercontinental dishes</p>
+
+          <div class="hero-ctas">
+            <a href="#menus" class="btn primary">Explore Menu</a>
+            <a href="#contact" class="btn ghost">Reserve</a>
+          </div>
+<br>
+          <p class="muted small contact-line">Call: +234 703 549 7359</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT / OWNER INTRO -->
+    <section id="about" class="container about-section glass-section">
+      <div class="about-grid glass">
+        <img class="owner-img" src="images/amok.jpg" alt="Owner portrait (Ada)" />
+        <div class="about-copy">
+          <h3>Hi — EAT WITH AMOK'S, the baker & head chef</h3>
+          <p>My food, cakes and small-chops are made the patient way: fresh ingredients, time, and love. I learned to cook from home recipes and fused them with modern flavors — everything is nourishing and made to feel like a warm hug.</p>
+          <p class="muted">Signature: Chocolate Truffle Cake • Jollof with plantain • Puff Puff with honey drizzle.</p>
+          <div><a href="#cakes" class="btn">See Cakes</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU DROPDOWN BANNER (duplicate top nav for clarity) -->
+<section id="menus" class="container menus-section">
+      
+  <!-- FOOD SECTION -->
+  <section id="food" class="category-section glass-section">
+
+  <!-- CAKES SECTION -->
+  <section id="cakes" class="category-section glass-section">
+    <h3>Cake</h3>
+    <br>
+
+    <div class="cards-grid">
+
+      <article class="product-card glass" data-name="Chocolate Truffle Cake" data-code="CAK-042" data-price="5000">
+        <div class="rep-3d rep-cake" aria-hidden="true">
+          <img src="https://lh3.googleusercontent.com/IDKSuIXba7atbYsUkAr-HMjvCnKZ9oeSygDW1Sl40kSWqVfs_OAfWeD5laZfuBmcOgIS3qreTD8RrE4kiFVoTRnm0C8ow09A1cXMqew8=w1200-l75" alt="Chocolate Truffle Cake" class="rep-img">
+        </div>
+        <div class="product-info">
+          <h4>Chocolate Truffle Cake</h4>
+          <p class="muted">8-inch • rich dark ganache</p>
+          <div class="product-actions">
+            <button class="btn tiny order-btn">Order</button>
+            <button class="btn tiny ghost wa-btn">WhatsApp</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card glass" data-name="Vanilla Celebration" data-code="CAK-101" data-price="4200">
+        <div class="rep-3d rep-cake" aria-hidden="true">
+          <img src="images/cakes/vanilla.jpg" alt="Vanilla Cake" class="rep-img">
+        </div>
+        <div class="product-info">
+          <h4>Vanilla Celebration</h4>
+          <p class="muted">Light sponge, buttercream</p>
+          <div class="product-actions">
+            <button class="btn tiny order-btn">Order</button>
+            <button class="btn tiny ghost wa-btn">WhatsApp</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+
+
+  <div class="section-head">
+    <h3>Food</h3>
+    <a class="readmore" href="#food-full">Read more →</a>
+  </div>
+
+  <div class="cards-grid">
+
+    <article class="product-card glass" data-name="Jollof Rice + Chicken" data-code="FOO-007" data-price="2500">
+      <div class="rep-3d rep-food" aria-hidden="true">
+        <img src="images/food/jollof-chicken.jpg" alt="Jollof Rice + Chicken" class="rep-img">
+      </div>
+      <div class="product-info">
+        <h4>Jollof Rice + Chicken</h4>
+        <p class="muted">Spiced tomato rice, fried chicken</p>
+        <div class="product-actions">
+          <button class="btn tiny order-btn">Order</button>
+          <button class="btn tiny ghost wa-btn">WhatsApp</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card glass" data-name="Fried Rice + Beef" data-code="FOO-009" data-price="2800">
+      <div class="rep-3d rep-food" aria-hidden="true">
+        <img src="images/food/fried-rice-beef.jpg" alt="Fried Rice + Beef" class="rep-img">
+      </div>
+      <div class="product-info">
+        <h4>Fried Rice + Beef</h4>
+        <p class="muted">House fried rice with sautéed beef</p>
+        <div class="product-actions">
+          <button class="btn tiny order-btn">Order</button>
+          <button class="btn tiny ghost wa-btn">WhatsApp</button>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+<!-- SMALL CHOPS -->
+<section id="smallchops" class="category-section glass-section">
+  <div class="section-head">
+    <h3>Small Chops</h3>
+    <a class="readmore" href="#smallchops-full">Read more →</a>
+  </div>
+
+  <div class="cards-grid">
+
+    <article class="product-card glass" data-name="Puff Puff (6pcs)" data-code="SML-003" data-price="700">
+      <div class="rep-3d rep-small" aria-hidden="true">
+        <img src="images/smallchops/puffpuff.jpg" alt="Puff Puff" class="rep-img">
+      </div>
+      <div class="product-info">
+        <h4>Puff Puff (6pcs)</h4>
+        <p class="muted">Soft & warm, with honey option</p>
+        <div class="product-actions">
+          <button class="btn tiny order-btn">Order</button>
+          <button class="btn tiny ghost wa-btn">WhatsApp</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card glass" data-name="Samosa (3pcs)" data-code="SML-011" data-price="900">
+      <div class="rep-3d rep-small" aria-hidden="true">
+        <img src="images/smallchops/samosa.jpg" alt="Samosa" class="rep-img">
+      </div>
+      <div class="product-info">
+        <h4>Samosa (3pcs)</h4>
+        <p class="muted">Crispy & savory</p>
+        <div class="product-actions">
+          <button class="btn tiny order-btn">Order</button>
+          <button class="btn tiny ghost wa-btn">WhatsApp</button>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+<!-- DRINKS -->
+<section id="drinks" class="category-section glass-section">
+  <div class="section-head">
+    <h3>Drinks</h3>
+    <a class="readmore" href="#drinks-full">Read more →</a>
+  </div>
+
+  <div class="cards-grid">
+
+    <article class="product-card glass" data-name="Hibiscus Cooler" data-code="DRK-021" data-price="600">
+      <div class="rep-3d rep-drink" aria-hidden="true">
+        <img src="images/drinks/hibiscus.jpg" alt="Hibiscus Cooler" class="rep-img">
+      </div>
+      <div class="product-info">
+        <h4>Hibiscus Cooler</h4>
+        <p class="muted">Refreshing chilled drink</p>
+        <div class="product-actions">
+          <button class="btn tiny order-btn">Order</button>
+          <button class="btn tiny ghost wa-btn">WhatsApp</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card glass" data-name="Zobo Punch" data-code="DRK-022" data-price="500">
+      <div class="rep-3d rep-drink" aria-hidden="true">
+        <img src="images/drinks/zobo.jpg" alt="Zobo Punch" class="rep-img">
+      </div>
+      <div class="product-info">
+        <h4>Zobo Punch</h4>
+        <p class="muted">Sweet and tangy</p>
+        <div class="product-actions">
+          <button class="btn tiny order-btn">Order</button>
+          <button class="btn tiny ghost wa-btn">WhatsApp</button>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+</section>
+
+
+    <!-- BUYER REVIEWS (carousel) -->
+    <section id="reviews" class="container reviews-section glass-section">
+      <h3>Buyer Reviews</h3>
+      <div class="reviews-wrap">
+        <button class="carousel-btn prev" aria-label="Previous review">‹</button>
+        <div class="reviews-carousel">
+          <blockquote class="review glass active">
+            <p>“The jollof tasted like home — pure comfort.”</p><cite>— Aisha</cite>
+          </blockquote>
+          <blockquote class="review glass">
+            <p>“Cake was moist and decadent. Will order again.”</p><cite>— David</cite>
+          </blockquote>
+          <blockquote class="review glass">
+            <p>“Puff puff & samosas were perfect for the party.”</p><cite>— Kemi</cite>
+          </blockquote>
+        </div>
+        <button class="carousel-btn next" aria-label="Next review">›</button>
+      </div>
+    </section>
+
+    <!-- CONTACT + MAP + PHONE -->
+    <section id="contact" class="container contact-section">
+      <div class="contact-grid">
+        <div class="contact-card glass">
+          <h3>Contact</h3>
+          <p class="muted">Questions, private events, or orders? Reach out.</p>
+          <ul class="contact-list">
+            <li><strong>Phone:</strong> <a href="tel:+2348012345678">+234 801 234 5678</a></li>
+            <li><strong>Address:</strong> 1234 Flavor St.</li>
+            <li><strong>Hours:</strong> Daily 9am — 11pm</li>
+          </ul>
+        </div>
+
+        <form id="contactForm" class="contact-form glass">
+          <label><span class="label">Name</span><input name="name" required placeholder="Your name" /></label>
+          <label><span class="label">Phone</span><input name="phone" required placeholder="+234..." /></label>
+          <label><span class="label">Email</span><input name="email" placeholder="you@example.com" /></label>
+          <label><span class="label">Message</span><textarea name="message" rows="4" placeholder="Write your message"></textarea></label>
+
+          <div class="form-actions">
+            <button class="btn primary" type="submit">Send Message</button>
+            <a id="contactWa" href="#" class="btn ghost">Message on WhatsApp</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer glass">
+    <div class="container footer-inner">
+      <div><strong>Nourish & Slice</strong><p class="muted small">Open daily • Pickup & Delivery</p></div>
+      <div class="footer-links">
+        <nav><a href="#">Privacy</a> · <a href="#">T&Cs</a> · <a href="#contact">Contact</a></nav>
+        <div class="socials"><a href="#" aria-label="facebook">FB</a> <a href="#" aria-label="instagram">IG</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ORDER MODAL -->
+  <div id="orderModal" class="modal" aria-hidden="true">
+    <div class="modal-dialog glass">
+      <button class="modal-close" id="closeModal" aria-label="Close">✕</button>
+      <h4 id="modalTitle">Order</h4>
+      <p id="orderItemName"><strong>Item:</strong> —</p>
+      <label>Quantity:<input id="orderQty" type="number" min="1" value="1" /></label>
+      <label>Note (optional):<input id="orderNote" type="text" placeholder="e.g. no onions" /></label>
+      <div class="modal-actions">
+        <button id="modalWhatsApp" class="btn primary">Order via WhatsApp</button>
+        <button id="modalAddCart" class="btn ghost">Add to cart (local)</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
