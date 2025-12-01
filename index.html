@@ -41,28 +41,73 @@
     </div>
   </header>
 
-  <main id="main">
+  <style>
+  /* Fade + slide up */
+  @keyframes heroFadeSlide {
+    0% {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
 
-    <!-- HERO / FEATURED CTA -->
-    <section id="hero" class="hero container">
-      <div class="hero-grid">
-        <div class="hero-image glass">
-          <img src="images/bg pic.jpg" alt="Featured dish" />
+  /* Image zoom entrance */
+  @keyframes heroZoom {
+    0% {
+      opacity: 0;
+      transform: scale(0.85);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  .animate-hero {
+    animation: heroFadeSlide 1.2s ease-out forwards;
+  }
+
+  .animate-zoom {
+    animation: heroZoom 1.3s ease-out forwards;
+  }
+</style>
+
+<main id="main">
+
+  <!-- HERO / FEATURED CTA -->
+  <section id="hero" class="hero container">
+    <div class="hero-grid">
+
+      <!-- IMAGE WITH ANIMATION -->
+      <div class="hero-image glass animate-zoom">
+        <img src="images/bg pic.jpg" alt="Featured dish" />
+      </div>
+
+      <!-- TEXT CONTENT WITH ANIMATION -->
+      <aside class="hero-card glass animate-hero" aria-labelledby="heroTitle">
+        <h2 id="heroTitle">EAT WITH AMOK'S</h2>
+        <p class="muted">
+          Am a caterer, A taste will convince you, i make tasty pasteries and cake, 
+          including local and intercontinental dishes
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#menus" class="btn primary">Explore Menu</a>
+          <a href="#contact" class="btn ghost">Reserve</a>
         </div>
 
-        <aside class="hero-card glass" aria-labelledby="heroTitle">
-          <h2 id="heroTitle">EAT WITH AMOK'S</h2>
-          <p class="muted">Am a caterer, A taste will convince you, i make tasty pasteries and cake, including local and intercontinental dishes</p>
+        <br>
 
-          <div class="hero-ctas">
-            <a href="#menus" class="btn primary">Explore Menu</a>
-            <a href="#contact" class="btn ghost">Reserve</a>
-          </div>
-<br>
-          <p class="muted small contact-line">Call: +234 703 549 7359</p>
-        </aside>
-      </div>
-    </section>
+        <p class="muted small contact-line">Call: +234 703 549 7359</p>
+      </aside>
+
+    </div>
+  </section>
+
+</main>
 
     <!-- ABOUT / OWNER INTRO -->
     <section id="about" class="container about-section glass-section">
@@ -106,7 +151,7 @@
 
       <article class="product-card glass" data-name="Vanilla Celebration" data-code="CAK-101" data-price="4200">
         <div class="rep-3d rep-cake" aria-hidden="true">
-          <img src="images/cakes/vanilla.jpg" alt="Vanilla Cake" class="rep-img">
+          <img src="https://img.freepik.com/premium-photo/carton-cake-kids-brick-wall-dark-background_120339-1974.jpg" alt="Vanilla Cake" class="rep-img">
         </div>
         <div class="product-info">
           <h4>Vanilla Celebration</h4>
@@ -132,7 +177,7 @@
 
     <article class="product-card glass" data-name="Jollof Rice + Chicken" data-code="FOO-007" data-price="2500">
       <div class="rep-3d rep-food" aria-hidden="true">
-        <img src="images/food/jollof-chicken.jpg" alt="Jollof Rice + Chicken" class="rep-img">
+        <img src="https://i.pinimg.com/originals/ee/ac/22/eeac22e76fd793c00fdaab9f37f1323f.jpg" alt="Jollof Rice + Chicken" class="rep-img">
       </div>
       <div class="product-info">
         <h4>Jollof Rice + Chicken</h4>
@@ -146,7 +191,7 @@
 
     <article class="product-card glass" data-name="Fried Rice + Beef" data-code="FOO-009" data-price="2800">
       <div class="rep-3d rep-food" aria-hidden="true">
-        <img src="images/food/fried-rice-beef.jpg" alt="Fried Rice + Beef" class="rep-img">
+        <img src="https://i.ytimg.com/vi/fh69ynLYLt4/maxresdefault.jpg" alt="Fried Rice + Beef" class="rep-img">
       </div>
       <div class="product-info">
         <h4>Fried Rice + Beef</h4>
@@ -173,7 +218,7 @@
 
     <article class="product-card glass" data-name="Puff Puff (6pcs)" data-code="SML-003" data-price="700">
       <div class="rep-3d rep-small" aria-hidden="true">
-        <img src="images/smallchops/puffpuff.jpg" alt="Puff Puff" class="rep-img">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.qMbb4Lc42xI3_H4Z9-ZuBAHaEJ?w=640&h=358&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Puff Puff" class="rep-img">
       </div>
       <div class="product-info">
         <h4>Puff Puff (6pcs)</h4>
@@ -187,7 +232,7 @@
 
     <article class="product-card glass" data-name="Samosa (3pcs)" data-code="SML-011" data-price="900">
       <div class="rep-3d rep-small" aria-hidden="true">
-        <img src="images/smallchops/samosa.jpg" alt="Samosa" class="rep-img">
+        <img src="https://img.freepik.com/premium-photo/savory-crispy-isolated-samosa_896558-1926.jpg?w=996" alt="Samosa" class="rep-img">
       </div>
       <div class="product-info">
         <h4>Samosa (3pcs)</h4>
@@ -214,7 +259,7 @@
 
     <article class="product-card glass" data-name="Hibiscus Cooler" data-code="DRK-021" data-price="600">
       <div class="rep-3d rep-drink" aria-hidden="true">
-        <img src="images/drinks/hibiscus.jpg" alt="Hibiscus Cooler" class="rep-img">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.CXjeUaqNT1JpUyKXL1qfpQHaE7?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Hibiscus Cooler" class="rep-img">
       </div>
       <div class="product-info">
         <h4>Hibiscus Cooler</h4>
@@ -228,7 +273,7 @@
 
     <article class="product-card glass" data-name="Zobo Punch" data-code="DRK-022" data-price="500">
       <div class="rep-3d rep-drink" aria-hidden="true">
-        <img src="images/drinks/zobo.jpg" alt="Zobo Punch" class="rep-img">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.OZzdaB37vJtaidEGXvuL9AHaE8?w=600&h=400&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Zobo Punch" class="rep-img">
       </div>
       <div class="product-info">
         <h4>Zobo Punch</h4>
@@ -247,64 +292,358 @@
 
 
     <!-- BUYER REVIEWS (carousel) -->
-    <section id="reviews" class="container reviews-section glass-section">
-      <h3>Buyer Reviews</h3>
-      <div class="reviews-wrap">
-        <button class="carousel-btn prev" aria-label="Previous review">‹</button>
-        <div class="reviews-carousel">
-          <blockquote class="review glass active">
-            <p>“The jollof tasted like home — pure comfort.”</p><cite>— Aisha</cite>
-          </blockquote>
-          <blockquote class="review glass">
-            <p>“Cake was moist and decadent. Will order again.”</p><cite>— David</cite>
-          </blockquote>
-          <blockquote class="review glass">
-            <p>“Puff puff & samosas were perfect for the party.”</p><cite>— Kemi</cite>
-          </blockquote>
-        </div>
-        <button class="carousel-btn next" aria-label="Next review">›</button>
-      </div>
-    </section>
+    <style>
+  /* Smooth fade between reviews */
+  @keyframes reviewFade {
+    0% {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .review {
+    opacity: 0;
+    animation: reviewFade 0.7s ease-out forwards;
+  }
+
+  .review.active {
+    opacity: 1;
+  }
+</style>
+
+<section id="reviews" class="container reviews-section glass-section">
+  <h3>Buyer Reviews</h3>
+
+  <div class="reviews-wrap">
+    <button class="carousel-btn prev" aria-label="Previous review">‹</button>
+
+    <div class="reviews-carousel">
+
+      <blockquote class="review glass active">
+        <p>“The jollof tasted like home — every bite hit the soul.”</p>
+        <cite>— Aisha</cite>
+      </blockquote>
+
+      <blockquote class="review glass">
+        <p>“My cake came out so soft and rich… zero crumbs left behind.”</p>
+        <cite>— David</cite>
+      </blockquote>
+
+      <blockquote class="review glass">
+        <p>“The puff-puff was bussing. Everybody at the event was asking for more.”</p>
+        <cite>— Kemi</cite>
+      </blockquote>
+
+      <blockquote class="review glass">
+        <p>“Presentation 10/10. Taste 10/10. Service 10/10. Zero complaints.”</p>
+        <cite>— Tope</cite>
+      </blockquote>
+
+      <blockquote class="review glass">
+        <p>“I don’t usually leave reviews, but this food deserves hype.”</p>
+        <cite>— Chinedu</cite>
+      </blockquote>
+
+      <blockquote class="review glass">
+        <p>“Fast delivery, fresh food, amazing flavor. I’m definitely coming back.”</p>
+        <cite>— Blessing</cite>
+      </blockquote>
+
+    </div>
+
+    <button class="carousel-btn next" aria-label="Next review">›</button>
+  </div>
+</section>
+
 
     <!-- CONTACT + MAP + PHONE -->
-    <section id="contact" class="container contact-section">
-      <div class="contact-grid">
-        <div class="contact-card glass">
-          <h3>Contact</h3>
-          <p class="muted">Questions, private events, or orders? Reach out.</p>
-          <ul class="contact-list">
-            <li><strong>Phone:</strong> <a href="tel:+2348012345678">+234 801 234 5678</a></li>
-            <li><strong>Address:</strong> 1234 Flavor St.</li>
-            <li><strong>Hours:</strong> Daily 9am — 11pm</li>
-          </ul>
-        </div>
+    <style>
+  .contact-section {
+    padding: 60px 0;
+  }
 
-        <form id="contactForm" class="contact-form glass">
-          <label><span class="label">Name</span><input name="name" required placeholder="Your name" /></label>
-          <label><span class="label">Phone</span><input name="phone" required placeholder="+234..." /></label>
-          <label><span class="label">Email</span><input name="email" placeholder="you@example.com" /></label>
-          <label><span class="label">Message</span><textarea name="message" rows="4" placeholder="Write your message"></textarea></label>
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+  }
 
-          <div class="form-actions">
-            <button class="btn primary" type="submit">Send Message</button>
-            <a id="contactWa" href="#" class="btn ghost">Message on WhatsApp</a>
-          </div>
-        </form>
+  /* Glass card style */
+  .glass {
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  /* Contact text styles */
+  .contact-card h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+
+  .contact-card p.muted {
+    margin-bottom: 20px;
+    color: #444;
+  }
+
+  .contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .contact-list li {
+    margin-bottom: 12px;
+    font-size: 16px;
+  }
+
+  .contact-list a {
+    color: #c084fc;
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  /* Form styling */
+  .contact-form label {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+    font-size: 15px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    margin-top: 5px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 15px;
+    background: rgba(255, 255, 255, 0.85);
+  }
+
+  .contact-form input:focus,
+  .contact-form textarea:focus {
+    border-color: #c084fc;
+  }
+
+  .form-actions {
+    margin-top: 10px;
+    display: flex;
+    gap: 12px;
+  }
+
+  .btn {
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    display: inline-block;
+  }
+
+  .btn.primary {
+    background: #c084fc;
+    color: white;
+  }
+
+  .btn.primary:hover {
+    background: #a855f7;
+  }
+
+  .btn.ghost {
+    border: 2px solid #c084fc;
+    color: #c084fc;
+  }
+
+  .btn.ghost:hover {
+    background: #c084fc;
+    color: white;
+  }
+
+  /* Mobile responsive */
+  @media(max-width: 850px) {
+    .contact-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+
+
+<section id="contact" class="container contact-section">
+
+  <div class="contact-grid">
+
+    <!-- CONTACT DETAILS -->
+    <div class="contact-card glass">
+      <h3>Contact</h3>
+      <p class="muted">Questions, private events, or orders? Reach out.</p>
+
+      <ul class="contact-list">
+        <li>
+          <strong>Phone:</strong>
+          <a href="tel:+2347035497359">+234 703 549 7359</a>
+        </li>
+        <li>
+          <strong>Address:</strong>
+          1234 Flavor St.
+        </li>
+        <li>
+          <strong>Hours:</strong>
+          Daily 9am — 11pm
+        </li>
+      </ul>
+    </div>
+
+    <!-- CONTACT FORM -->
+    <form id="contactForm" class="contact-form glass">
+      <label>
+        <span class="label">Name</span>
+        <input name="name" required placeholder="Your name" />
+      </label>
+
+      <label>
+        <span class="label">Phone</span>
+        <input name="phone" required placeholder="+234..." />
+      </label>
+
+      <label>
+        <span class="label">Email</span>
+        <input name="email" placeholder="you@example.com" />
+      </label>
+
+      <label>
+        <span class="label">Message</span>
+        <textarea name="message" rows="4" placeholder="Write your message"></textarea>
+      </label>
+
+      <div class="form-actions">
+        <button class="btn primary" type="submit">Send Message</button>
+        <a id="contactWa" href="#" class="btn ghost">Message on WhatsApp</a>
       </div>
-    </section>
+    </form>
 
-  </main>
+  </div>
+
+</section>
+
 
   <!-- FOOTER -->
-  <footer class="site-footer glass">
-    <div class="container footer-inner">
-      <div><strong>Nourish & Slice</strong><p class="muted small">Open daily • Pickup & Delivery</p></div>
-      <div class="footer-links">
-        <nav><a href="#">Privacy</a> · <a href="#">T&Cs</a> · <a href="#contact">Contact</a></nav>
-        <div class="socials"><a href="#" aria-label="facebook">FB</a> <a href="#" aria-label="instagram">IG</a></div>
+<footer class="site-footer glass">
+  <div class="container footer-inner">
+    <div class="footer-info">
+      <strong>Nourish & Slice</strong>
+      <p class="muted small">Open daily • Pickup & Delivery</p>
+    </div>
+
+    <div class="footer-links">
+      <nav>
+        <a href="#">Privacy</a> · 
+        <a href="#">T&Cs</a> · 
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="socials">
+        <!-- Facebook -->
+        <a href="#" aria-label="Facebook" class="social-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" width="28" height="28" fill="#1877F2">
+            <path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S303.77 0 277.53 0C193.7 0 140.28 54.42 140.28 153.53v41.81H52v92.66h88.28V512h107.57V288z"/>
+          </svg>
+        </a>
+
+        <!-- Instagram -->
+        <a href="#" aria-label="Instagram" class="social-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="28" height="28" fill="#E1306C">
+            <path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9 114.9-51.3 114.9-114.9-51.3-114.9-114.9-114.9zm0 189.6c-41.3 0-74.7-33.4-74.7-74.7s33.4-74.7 74.7-74.7 74.7 33.4 74.7 74.7-33.4 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.9-26.9 26.9-14.9 0-26.9-12-26.9-26.9s12-26.9 26.9-26.9 26.9 12 26.9 26.9zm76.1 27.2c-.1-54.4-44.2-98.5-98.6-98.6H98.6C44.2 65.7.1 109.8 0 164.2v183.6c.1 54.4 44.2 98.5 98.6 98.6h248.9c54.4-.1 98.5-44.2 98.6-98.6V164.2zM398.8 347.8c0 35.5-28.9 64.4-64.4 64.4H113.6c-35.5 0-64.4-28.9-64.4-64.4V164.2c0-35.5 28.9-64.4 64.4-64.4h220.8c35.5 0 64.4 28.9 64.4 64.4v183.6z"/>
+          </svg>
+        </a>
+
+        <!-- TikTok -->
+        <a href="#" aria-label="TikTok" class="social-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="28" height="28" fill="#010101">
+            <path d="M448,209.9c-16.5,7.3-34.1,12.3-52.4,14.5c-8.5-26.3-33.9-45.5-63.6-45.5c-35.3,0-63.9,28.6-63.9,63.9 c0,1.4,0,2.7,0.1,4c-40.7,0-73.8,33.1-73.8,73.8c0,40.7,33.1,73.8,73.8,73.8c35.1,0,64.3-25.8,72.1-59.8 c19.8,0.6,39.6-3.8,58.3-13.3V209.9z"/>
+          </svg>
+        </a>
       </div>
     </div>
-  </footer>
+  </div>
+
+  <style>
+    .site-footer {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(20px);
+      padding: 2rem 1rem;
+      color: #fff;
+      font-family: sans-serif;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      gap: 1rem;
+    }
+
+    .footer-links nav a {
+      color: #fff;
+      margin: 0 0.5rem;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .footer-links nav a:hover {
+      text-decoration: underline;
+    }
+
+    .socials {
+      display: flex;
+      gap: 0.8rem;
+      margin-top: 0.5rem;
+    }
+
+    .social-icon svg {
+      width: 32px;
+      height: 32px;
+      transition: transform 0.3s;
+    }
+
+    .social-icon:hover svg {
+      transform: scale(1.2);
+    }
+
+    .footer-info strong {
+      display: block;
+      font-size: 1.2rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .muted.small {
+      font-size: 0.85rem;
+      color: #ccc;
+    }
+
+    @media(max-width:768px){
+      .footer-inner {
+        flex-direction: column;
+        text-align: center;
+      }
+      .socials {
+        justify-content: center;
+      }
+    }
+  </style>
+</footer>
+
 
   <!-- ORDER MODAL -->
   <div id="orderModal" class="modal" aria-hidden="true">
