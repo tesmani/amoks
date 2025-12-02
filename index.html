@@ -7,6 +7,128 @@
   <link rel="stylesheet" href="styles.css" />
   
 </head>
+<style>
+/* ===== Full Page Background ===== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(-45deg, #FF9A9E, #FAD0C4, #FF7E5F, #FEB47B);
+  background-size: 400% 400%;
+  animation: gradientShift 20s ease infinite;
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* Gradient Animation */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ===== Section Cards ===== */
+.category-section {
+  backdrop-filter: blur(15px) saturate(180%);
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 1.5rem;
+  padding: 3rem 1rem;
+  margin: 2rem auto;
+  max-width: 1200px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover Pop Effect */
+.category-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 25px 60px rgba(0,0,0,0.25);
+}
+
+/* Section Heading */
+.category-section h3 {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 2rem;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+}
+
+/* ===== Glass Cards ===== */
+.product-card.glass {
+  backdrop-filter: blur(12px) saturate(180%);
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 1rem;
+  padding: 1rem;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+  animation: floatCard 6s ease-in-out infinite;
+}
+
+.product-card.glass:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+/* Card Image Effects */
+.product-card .rep-img {
+  border-radius: 1rem;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.product-card:hover .rep-img {
+  transform: scale(1.08) rotate(1deg);
+  box-shadow: 0 15px 30px rgba(255,255,255,0.3);
+}
+
+/* Floating Animation */
+@keyframes floatCard {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0px); }
+}
+
+/* ===== Read More Button ===== */
+.readmore {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.7rem 1.5rem;
+  border-radius: 50px;
+  background: linear-gradient(90deg, #FF7E5F, #FEB47B, #FF7E5F);
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+.readmore:hover {
+  transform: scale(1.1) rotate(-1deg);
+  background: linear-gradient(90deg, #FEB47B, #FF7E5F, #FEB47B);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* ===== Grid Layout ===== */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .category-section h3 {
+    font-size: 1.8rem;
+  }
+  .readmore {
+    font-size: 0.95rem;
+    padding: 0.6rem 1.4rem;
+  }
+}
+</style>
+
 <body>
   <!-- HEADER -->
   <header class="site-header glass">
@@ -83,7 +205,7 @@
 
       <!-- IMAGE WITH ANIMATION -->
       <div class="hero-image glass animate-zoom">
-        <img src="images/bg pic.jpg" alt="Featured dish" />
+        <img src="images/bg pic.jpg" style="border-radius: 40px;" alt="Featured dish" />
       </div>
 
       <!-- TEXT CONTENT WITH ANIMATION -->
@@ -124,10 +246,7 @@
 
     <!-- MENU DROPDOWN BANNER (duplicate top nav for clarity) -->
 <section id="menus" class="container menus-section">
-      
-  <!-- FOOD SECTION -->
-  <section id="food" class="category-section glass-section">
-
+  
   <!-- CAKES SECTION -->
   <section id="cakes" class="category-section glass-section">
     <h3>Cake</h3>
@@ -164,129 +283,138 @@
       </article>
 
     </div>
+
+    <!-- Read More under card grid -->
+    <div class="readmore-container">
+      <a class="readmore" href="#cakes-full">Read more →</a>
+    </div>
   </section>
 
-
-
-  <div class="section-head">
+  <!-- FOOD SECTION -->
+  <section id="food" class="category-section glass-section">
     <h3>Food</h3>
-    <a class="readmore" href="#food-full">Read more →</a>
-  </div>
 
-  <div class="cards-grid">
+    <div class="cards-grid">
 
-    <article class="product-card glass" data-name="Jollof Rice + Chicken" data-code="FOO-007" data-price="2500">
-      <div class="rep-3d rep-food" aria-hidden="true">
-        <img src="https://i.pinimg.com/originals/ee/ac/22/eeac22e76fd793c00fdaab9f37f1323f.jpg" alt="Jollof Rice + Chicken" class="rep-img">
-      </div>
-      <div class="product-info">
-        <h4>Jollof Rice + Chicken</h4>
-        <p class="muted">Spiced tomato rice, fried chicken</p>
-        <div class="product-actions">
-          <button class="btn tiny order-btn">Order</button>
-          <button class="btn tiny ghost wa-btn">WhatsApp</button>
+      <article class="product-card glass" data-name="Jollof Rice + Chicken" data-code="FOO-007" data-price="2500">
+        <div class="rep-3d rep-food" aria-hidden="true">
+          <img src="https://i.pinimg.com/originals/ee/ac/22/eeac22e76fd793c00fdaab9f37f1323f.jpg" alt="Jollof Rice + Chicken" class="rep-img">
         </div>
-      </div>
-    </article>
-
-    <article class="product-card glass" data-name="Fried Rice + Beef" data-code="FOO-009" data-price="2800">
-      <div class="rep-3d rep-food" aria-hidden="true">
-        <img src="https://i.ytimg.com/vi/fh69ynLYLt4/maxresdefault.jpg" alt="Fried Rice + Beef" class="rep-img">
-      </div>
-      <div class="product-info">
-        <h4>Fried Rice + Beef</h4>
-        <p class="muted">House fried rice with sautéed beef</p>
-        <div class="product-actions">
-          <button class="btn tiny order-btn">Order</button>
-          <button class="btn tiny ghost wa-btn">WhatsApp</button>
+        <div class="product-info">
+          <h4>Jollof Rice + Chicken</h4>
+          <p class="muted">Spiced tomato rice, fried chicken</p>
+          <div class="product-actions">
+            <button class="btn tiny order-btn">Order</button>
+            <button class="btn tiny ghost wa-btn">WhatsApp</button>
+          </div>
         </div>
-      </div>
-    </article>
+      </article>
 
-  </div>
-</section>
+      <article class="product-card glass" data-name="Fried Rice + Beef" data-code="FOO-009" data-price="2800">
+        <div class="rep-3d rep-food" aria-hidden="true">
+          <img src="https://i.ytimg.com/vi/fh69ynLYLt4/maxresdefault.jpg" alt="Fried Rice + Beef" class="rep-img">
+        </div>
+        <div class="product-info">
+          <h4>Fried Rice + Beef</h4>
+          <p class="muted">House fried rice with sautéed beef</p>
+          <div class="product-actions">
+            <button class="btn tiny order-btn">Order</button>
+            <button class="btn tiny ghost wa-btn">WhatsApp</button>
+          </div>
+        </div>
+      </article>
 
+    </div>
 
-<!-- SMALL CHOPS -->
-<section id="smallchops" class="category-section glass-section">
-  <div class="section-head">
+    <!-- Read More under card grid -->
+    <div class="readmore-container">
+      <a class="readmore" href="#food-full">Read more →</a>
+    </div>
+  </section>
+
+  <!-- SMALL CHOPS -->
+  <section id="smallchops" class="category-section glass-section">
     <h3>Small Chops</h3>
-    <a class="readmore" href="#smallchops-full">Read more →</a>
-  </div>
 
-  <div class="cards-grid">
+    <div class="cards-grid">
 
-    <article class="product-card glass" data-name="Puff Puff (6pcs)" data-code="SML-003" data-price="700">
-      <div class="rep-3d rep-small" aria-hidden="true">
-        <img src="https://tse1.mm.bing.net/th/id/OIP.qMbb4Lc42xI3_H4Z9-ZuBAHaEJ?w=640&h=358&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Puff Puff" class="rep-img">
-      </div>
-      <div class="product-info">
-        <h4>Puff Puff (6pcs)</h4>
-        <p class="muted">Soft & warm, with honey option</p>
-        <div class="product-actions">
-          <button class="btn tiny order-btn">Order</button>
-          <button class="btn tiny ghost wa-btn">WhatsApp</button>
+      <article class="product-card glass" data-name="Puff Puff (6pcs)" data-code="SML-003" data-price="700">
+        <div class="rep-3d rep-small" aria-hidden="true">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.qMbb4Lc42xI3_H4Z9-ZuBAHaEJ?w=640&h=358&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Puff Puff" class="rep-img">
         </div>
-      </div>
-    </article>
-
-    <article class="product-card glass" data-name="Samosa (3pcs)" data-code="SML-011" data-price="900">
-      <div class="rep-3d rep-small" aria-hidden="true">
-        <img src="https://img.freepik.com/premium-photo/savory-crispy-isolated-samosa_896558-1926.jpg?w=996" alt="Samosa" class="rep-img">
-      </div>
-      <div class="product-info">
-        <h4>Samosa (3pcs)</h4>
-        <p class="muted">Crispy & savory</p>
-        <div class="product-actions">
-          <button class="btn tiny order-btn">Order</button>
-          <button class="btn tiny ghost wa-btn">WhatsApp</button>
+        <div class="product-info">
+          <h4>Puff Puff (6pcs)</h4>
+          <p class="muted">Soft & warm, with honey option</p>
+          <div class="product-actions">
+            <button class="btn tiny order-btn">Order</button>
+            <button class="btn tiny ghost wa-btn">WhatsApp</button>
+          </div>
         </div>
-      </div>
-    </article>
+      </article>
 
-  </div>
-</section>
+      <article class="product-card glass" data-name="Samosa (3pcs)" data-code="SML-011" data-price="900">
+        <div class="rep-3d rep-small" aria-hidden="true">
+          <img src="https://img.freepik.com/premium-photo/savory-crispy-isolated-samosa_896558-1926.jpg?w=996" alt="Samosa" class="rep-img">
+        </div>
+        <div class="product-info">
+          <h4>Samosa (3pcs)</h4>
+          <p class="muted">Crispy & savory</p>
+          <div class="product-actions">
+            <button class="btn tiny order-btn">Order</button>
+            <button class="btn tiny ghost wa-btn">WhatsApp</button>
+          </div>
+        </div>
+      </article>
 
+    </div>
 
-<!-- DRINKS -->
-<section id="drinks" class="category-section glass-section">
-  <div class="section-head">
+    <!-- Read More under card grid -->
+    <div class="readmore-container">
+      <a class="readmore" href="#smallchops-full">Read more →</a>
+    </div>
+  </section>
+
+  <!-- DRINKS -->
+  <section id="drinks" class="category-section glass-section">
     <h3>Drinks</h3>
-    <a class="readmore" href="#drinks-full">Read more →</a>
-  </div>
 
-  <div class="cards-grid">
+    <div class="cards-grid">
 
-    <article class="product-card glass" data-name="Hibiscus Cooler" data-code="DRK-021" data-price="600">
-      <div class="rep-3d rep-drink" aria-hidden="true">
-        <img src="https://tse2.mm.bing.net/th/id/OIP.CXjeUaqNT1JpUyKXL1qfpQHaE7?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Hibiscus Cooler" class="rep-img">
-      </div>
-      <div class="product-info">
-        <h4>Hibiscus Cooler</h4>
-        <p class="muted">Refreshing chilled drink</p>
-        <div class="product-actions">
-          <button class="btn tiny order-btn">Order</button>
-          <button class="btn tiny ghost wa-btn">WhatsApp</button>
+      <article class="product-card glass" data-name="Hibiscus Cooler" data-code="DRK-021" data-price="600">
+        <div class="rep-3d rep-drink" aria-hidden="true">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.CXjeUaqNT1JpUyKXL1qfpQHaE7?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Hibiscus Cooler" class="rep-img">
         </div>
-      </div>
-    </article>
-
-    <article class="product-card glass" data-name="Zobo Punch" data-code="DRK-022" data-price="500">
-      <div class="rep-3d rep-drink" aria-hidden="true">
-        <img src="https://tse4.mm.bing.net/th/id/OIP.OZzdaB37vJtaidEGXvuL9AHaE8?w=600&h=400&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Zobo Punch" class="rep-img">
-      </div>
-      <div class="product-info">
-        <h4>Zobo Punch</h4>
-        <p class="muted">Sweet and tangy</p>
-        <div class="product-actions">
-          <button class="btn tiny order-btn">Order</button>
-          <button class="btn tiny ghost wa-btn">WhatsApp</button>
+        <div class="product-info">
+          <h4>Hibiscus Cooler</h4>
+          <p class="muted">Refreshing chilled drink</p>
+          <div class="product-actions">
+            <button class="btn tiny order-btn">Order</button>
+            <button class="btn tiny ghost wa-btn">WhatsApp</button>
+          </div>
         </div>
-      </div>
-    </article>
+      </article>
 
-  </div>
-</section>
+      <article class="product-card glass" data-name="Zobo Punch" data-code="DRK-022" data-price="500">
+        <div class="rep-3d rep-drink" aria-hidden="true">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.OZzdaB37vJtaidEGXvuL9AHaE8?w=600&h=400&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Zobo Punch" class="rep-img">
+        </div>
+        <div class="product-info">
+          <h4>Zobo Punch</h4>
+          <p class="muted">Sweet and tangy</p>
+          <div class="product-actions">
+            <button class="btn tiny order-btn">Order</button>
+            <button class="btn tiny ghost wa-btn">WhatsApp</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- Read More under card grid -->
+    <div class="readmore-container">
+      <a class="readmore" href="#drinks-full">Read more →</a>
+    </div>
+  </section>
 
 </section>
 
