@@ -5,88 +5,75 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Eat with Amok's</title>
   <link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   
 </head>
 <style>
-/* ===== Full Page Background ===== */
+/* ===== Calm Minimal Background ===== */
 body {
   margin: 0;
   padding: 0;
   font-family: 'Poppins', sans-serif;
-  background: linear-gradient(-45deg, #FF9A9E, #FAD0C4, #FF7E5F, #FEB47B);
-  background-size: 400% 400%;
-  animation: gradientShift 20s ease infinite;
+  background: whitesmoke;
   min-height: 100vh;
-  color: #fff;
-}
-
-/* Gradient Animation */
-@keyframes gradientShift {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
+  color: #333;
 }
 
 /* ===== Section Cards ===== */
 .category-section {
-  backdrop-filter: blur(15px) saturate(180%);
-  background: rgba(255, 255, 255, 0.15);
+  background: white;
+  backdrop-filter: blur(6px);
   border-radius: 1.5rem;
   padding: 3rem 1rem;
   margin: 2rem auto;
   max-width: 1200px;
-  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  border: 1px solid rgba(0,0,0,0.06);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Hover Pop Effect */
 .category-section:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 25px 60px rgba(0,0,0,0.25);
+  transform: translateY(-3px);
+  box-shadow: 0 14px 35px rgba(0,0,0,0.12);
 }
 
-/* Section Heading */
+/* ===== Section Heading ===== */
 .category-section h3 {
   text-align: center;
-  font-size: 2.2rem;
+  font-size: 2rem;
   font-weight: 800;
+  color: #222;
   margin-bottom: 2rem;
-  text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
 }
 
-/* ===== Glass Cards ===== */
+/* ===== Soft Glass Product Cards ===== */
 .product-card.glass {
-  backdrop-filter: blur(12px) saturate(180%);
-  background: rgba(255, 255, 255, 0.2);
-  border: 1px solid rgba(255,255,255,0.25);
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
   border-radius: 1rem;
   padding: 1rem;
-  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  border: 1px solid rgba(0,0,0,0.05);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+  transition: 0.3s ease;
   cursor: pointer;
-  animation: floatCard 6s ease-in-out infinite;
 }
 
 .product-card.glass:hover {
-  transform: translateY(-10px) scale(1.05);
-  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+  transform: translateY(-8px);
+  box-shadow: 0 10px 28px rgba(0,0,0,0.12);
 }
 
 /* Card Image Effects */
 .product-card .rep-img {
+  width: 100%;
   border-radius: 1rem;
-  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  object-fit: cover;
+  transition: 0.4s ease;
 }
 
 .product-card:hover .rep-img {
-  transform: scale(1.08) rotate(1deg);
-  box-shadow: 0 15px 30px rgba(255,255,255,0.3);
-}
-
-/* Floating Animation */
-@keyframes floatCard {
-  0% { transform: translateY(0px); }
-  50% { transform: translateY(-6px); }
-  100% { transform: translateY(0px); }
+  transform: scale(1.04);
+  box-shadow: 0 12px 22px rgba(0,0,0,0.12);
 }
 
 /* ===== Read More Button ===== */
@@ -95,19 +82,19 @@ body {
   margin-top: 1rem;
   padding: 0.7rem 1.5rem;
   border-radius: 50px;
-  background: linear-gradient(90deg, #FF7E5F, #FEB47B, #FF7E5F);
-  color: white;
+  background: white;
+  color: #333;
   font-weight: 700;
   text-decoration: none;
-  text-align: center;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
   transition: all 0.3s ease;
 }
 
 .readmore:hover {
-  transform: scale(1.1) rotate(-1deg);
-  background: linear-gradient(90deg, #FEB47B, #FF7E5F, #FEB47B);
-  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  transform: scale(1.05);
+  background: whitesmoke;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
 }
 
 /* ===== Grid Layout ===== */
@@ -120,11 +107,11 @@ body {
 /* ===== Responsive ===== */
 @media (max-width: 768px) {
   .category-section h3 {
-    font-size: 1.8rem;
+    font-size: 1.7rem;
   }
   .readmore {
     font-size: 0.95rem;
-    padding: 0.6rem 1.4rem;
+    padding: 0.6rem 1.3rem;
   }
 }
 </style>
@@ -679,29 +666,24 @@ body {
         <a href="#contact">Contact</a>
       </nav>
       <div class="socials">
-        <!-- Facebook -->
-        <a href="#" aria-label="Facebook" class="social-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" width="28" height="28" fill="#1877F2">
-            <path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S303.77 0 277.53 0C193.7 0 140.28 54.42 140.28 153.53v41.81H52v92.66h88.28V512h107.57V288z"/>
-          </svg>
-        </a>
 
-        <!-- Instagram -->
-        <a href="#" aria-label="Instagram" class="social-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="28" height="28" fill="#E1306C">
-            <path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9 114.9-51.3 114.9-114.9-51.3-114.9-114.9-114.9zm0 189.6c-41.3 0-74.7-33.4-74.7-74.7s33.4-74.7 74.7-74.7 74.7 33.4 74.7 74.7-33.4 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.9-26.9 26.9-14.9 0-26.9-12-26.9-26.9s12-26.9 26.9-26.9 26.9 12 26.9 26.9zm76.1 27.2c-.1-54.4-44.2-98.5-98.6-98.6H98.6C44.2 65.7.1 109.8 0 164.2v183.6c.1 54.4 44.2 98.5 98.6 98.6h248.9c54.4-.1 98.5-44.2 98.6-98.6V164.2zM398.8 347.8c0 35.5-28.9 64.4-64.4 64.4H113.6c-35.5 0-64.4-28.9-64.4-64.4V164.2c0-35.5 28.9-64.4 64.4-64.4h220.8c35.5 0 64.4 28.9 64.4 64.4v183.6z"/>
-          </svg>
-        </a>
+  <!-- Facebook -->
+  <a href="#" aria-label="Facebook" class="social-icon">
+    <i class="fa-brands fa-facebook-f"></i>
+  </a>
 
-        <!-- TikTok -->
-        <a href="#" aria-label="TikTok" class="social-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="28" height="28" fill="#010101">
-            <path d="M448,209.9c-16.5,7.3-34.1,12.3-52.4,14.5c-8.5-26.3-33.9-45.5-63.6-45.5c-35.3,0-63.9,28.6-63.9,63.9 c0,1.4,0,2.7,0.1,4c-40.7,0-73.8,33.1-73.8,73.8c0,40.7,33.1,73.8,73.8,73.8c35.1,0,64.3-25.8,72.1-59.8 c19.8,0.6,39.6-3.8,58.3-13.3V209.9z"/>
-          </svg>
-        </a>
-      </div>
-    </div>
-  </div>
+  <!-- Instagram -->
+  <a href="#" aria-label="Instagram" class="social-icon">
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+
+  <!-- TikTok -->
+  <a href="#" aria-label="TikTok" class="social-icon">
+    <i class="fa-brands fa-tiktok"></i>
+  </a>
+
+</div>
+
 
   <style>
     .site-footer {

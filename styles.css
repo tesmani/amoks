@@ -439,3 +439,31 @@ body{
   border-radius: 14px;
 }
 
+
+.socials {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.social-icon {
+  width: 40px;
+  height: 40px;
+  background: white;
+  color: #333;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.social-icon:hover {
+  transform: translateY(-4px);
+  background: whitesmoke;
+  color: #111;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
